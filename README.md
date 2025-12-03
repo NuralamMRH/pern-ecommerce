@@ -1,4 +1,4 @@
-<h1 align="center">✨ PERN Stack Tutorial ✨</h1>
+<h1 align="center">✨ PERN Stack Ecommerce ✨</h1>
 
 ![Demo App](/frontend/public/screenshot-for-readme.png)
 
